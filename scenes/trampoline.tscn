@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://trampoline"]
+
+[ext_resource type="Script" path="res://scripts/trampoline.gd" id="1"]
+
+[node name="Trampoline" type="StaticBody2D"]
+script = ExtResource("1")

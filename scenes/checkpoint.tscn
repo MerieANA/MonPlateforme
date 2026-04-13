@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://checkpoint"]
+
+[ext_resource type="Script" path="res://scripts/checkpoint.gd" id="1"]
+
+[node name="Checkpoint" type="Area2D"]
+script = ExtResource("1")

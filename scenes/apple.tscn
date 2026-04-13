@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://pple001"]
+
+[ext_resource type="Script" path="res://scripts/apple.gd" id="1_apple"]
+[ext_resource type="AudioStream" path="res://assets/sounds/collect_apple.wav" id="2_collect"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 20.0
+
+[node name="Apple" type="Area2D"]
+script = ExtResource("1_apple")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_1")
+
+[node name="CollectSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_collect")

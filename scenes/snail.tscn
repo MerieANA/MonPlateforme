@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://snail001"]
+
+[ext_resource type="Script" path="res://scripts/snail.gd" id="1_snail"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(70, 45)
+
+[node name="Snail" type="CharacterBody2D"]
+script = ExtResource("1_snail")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_1")
+position = Vector2(0, 8)
